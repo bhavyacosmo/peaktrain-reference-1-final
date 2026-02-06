@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peaktrain - Online Fitness Coaching That Fits Your Life</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in" id="home">
+        <div class="container">
+            <div class="hero-content"
+                style="text-align: left; align-items: flex-start; display: flex; flex-direction: column;">
+
+                <!-- Logo Left Aligned -->
+                <div class="logo-container" style="margin-bottom: 20px; text-align: left;">
+                    <img src="Peak-Train-1.png" alt="Peaktrain Logo" style="max-width: 90px;">
+                </div>
+
+                <h1 class="mb-4">Online Fitness <br><span class="text-primary">Coaching</span><br>That Fits Your Life
+                </h1>
+
+                <h3 class="text-primary mb-2" style="font-size: 1.5rem;">Built for Busy Professionals</h3>
+
+                <p class="hero-subtitle" style="margin-left: 0; margin-right: auto; max-width: 90%;">No more
+                    guesswork, crash diets, or generic apps, just
+                    personalized, results-driven support from your <span class="text-primary"
+                        style="font-weight: 600;">Online Fitness Coach</span>.</p>
+
+                <div class="mb-6" style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: flex-start;">
+                    <a href="#" class="btn btn-primary pulse modal-trigger">Apply Now</a>
+
+                </div>
+
+                <div class="hero-stats" style="justify-content: flex-start;">
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Success Stories</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">2+</span>
+                        <span class="stat-label">Countries Served</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-container">
+                <!-- Restored Image -->
+                <img src="Screenshot 2026-02-05 163944.png" alt="Peak Train App Interface"
+                    style="box-shadow: none; border-radius: 0; background: transparent;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured In Section (Sliding Logos) -->
+    <section class="featured-section fade-in">
+        <div class="container">
+            <div class="featured-header">
+                <h3>Featured In</h3>
+            </div>
+            <div class="logo-slider">
+                <div class="logo-slide-track">
+                    <!-- Original Logos (Using text/placeholders as requested) -->
+                    <div class="logo-slide"><span>CNBC TV18</span></div>
+                    <div class="logo-slide"><span>Indian Startup News</span></div>
+                    <div class="logo-slide"><span>The Indian Express</span></div>
+                    <div class="logo-slide"><span>Business Standard</span></div>
+                    <div class="logo-slide"><span>The Week</span></div>
+
+                    <!-- Duplicate for Infinite Scroll -->
+                    <div class="logo-slide"><span>CNBC TV18</span></div>
+                    <div class="logo-slide"><span>Indian Startup News</span></div>
+                    <div class="logo-slide"><span>The Indian Express</span></div>
+                    <div class="logo-slide"><span>Business Standard</span></div>
+                    <div class="logo-slide"><span>The Week</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Results -->
+    <section class="section bg-off-white fade-in">
+        <div class="container">
+            <h2 class="text-center mb-6">Real Clients. Real Results.</h2>
+            <div class="grid-3">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <p>"As a busy professional, I never thought I could get in shape without spending hours in the gym.
+                        Peaktrain changed my perspective completely!"</p>
+                    <div class="user-info">
+                        <div class="user-avatar"></div> <!-- Placeholder -->
+                        <div>
+                            <h4>Sidharth M.</h4>
+                            <span style="font-size: 0.9rem; color: var(--text-light);">Software Engineer</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <p>"The personalized nutrition plan was a game changer. I'm eating the foods I love and still losing
+                        fat. Highly recommend!"</p>
+                    <div class="user-info">
+                        <div class="user-avatar"></div>
+                        <div>
+                            <h4>Priya K.</h4>
+                            <span style="font-size: 0.9rem; color: var(--text-light);">Marketing Manager</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <p>"Peaktrain's coaching is not just about workouts; it's about a lifestyle change. I feel stronger
+                        and more energetic than ever."</p>
+                    <div class="user-info">
+                        <div class="user-avatar"></div>
+                        <div>
+                            <h4>Rohan D.</h4>
+                            <span style="font-size: 0.9rem; color: var(--text-light);">Entrepreneur</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Results Gallery (Dark Section) -->
+    <section class="real-results-section fade-in" id="success-stories">
+        <div class="container">
+            <div class="real-results-header">
+                <h2>"Client <span>Testimonials</span>"</h2>
+            </div>
+
+            <div class="gallery-wrapper">
+                <button class="scroll-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="results-gallery" id="resultsGallery">
+                    <!-- Images will be duplicated by JS for infinite loop -->
+                    <div class="result-item">
+                        <img src="20250211_191952-scaled-1.jpg" alt="Client Transformation 1">
+                    </div>
+                    <div class="result-item">
+                        <img src="20250212_183001-scaled-1 (1).jpg" alt="Client Transformation 2">
+                    </div>
+                    <div class="result-item">
+                        <img src="IMG-20250211-WA0143-scaled-1.jpg" alt="Client Transformation 3">
+                    </div>
+                    <div class="result-item">
+                        <img src="IMG_3194-scaled-1.jpg" alt="Client Transformation 4">
+                    </div>
+                </div>
+                <button class="scroll-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <div class="results-btn-container">
+                <a href="#enroll" class="btn btn-primary">Next One Is You <i class="fas fa-arrow-right"
+                        style="margin-left: 8px;"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <!-- Features Section -->
+    <section class="section fade-in">
+        <div class="container">
+            <h2 class="text-center mb-6">Why Choose Peaktrain?</h2>
+            <div class="grid-3">
+                <div class="card text-center">
+                    <div class="feature-icon" style="margin: 0 auto 20px;"><i class="fas fa-user-tie"></i></div>
+                    <h3>Real Coaches</h3>
+                    <p style="color: var(--text-light);">Real human coaches, not faceless apps. We work with you
+                        personally.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="feature-icon" style="margin: 0 auto 20px;"><i class="fas fa-chart-line"></i></div>
+                    <h3>Sustainable Results</h3>
+                    <p style="color: var(--text-light);">We focus on long-term lifestyle changes, not quick fixes or fad
+                        diets.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="feature-icon" style="margin: 0 auto 20px;"><i class="fas fa-globe-americas"></i></div>
+                    <h3>Global Reach</h3>
+                    <p style="color: var(--text-light);">Successfully coaching clients across India and Canada.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="feature-icon" style="margin: 0 auto 20px;"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Smart App</h3>
+                    <p style="color: var(--text-light);">Track your workouts, nutrition, and progress all in one place.
+                    </p>
+                </div>
+                <div class="card text-center">
+                    <div class="feature-icon" style="margin: 0 auto 20px;"><i class="fas fa-utensils"></i></div>
+                    <h3>Flexible Nutrition</h3>
+                    <p style="color: var(--text-light);">Enjoy your favorite Indian foods while reaching your goals.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="feature-icon" style="margin: 0 auto 20px;"><i class="fas fa-brain"></i></div>
+                    <h3>Expert Support</h3>
+                    <p style="color: var(--text-light);">Weekly check-ins and adjustments to keep you on track.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section (Card Stack Animation) -->
+    <section class="stack-section fade-in">
+        <div class="container">
+            <div class="stack-header">
+                <h2><span style="color: var(--primary-color);">Peaktrain</span> Is Perfect For You</h2>
+            </div>
+
+            <div class="stack-wrapper">
+                <!-- Card 1 -->
+                <div class="stack-card">
+                    <div class="stack-card-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="stack-card-content">
+                        <h3>Struggling to Lose Weight?</h3>
+                        <p>If you're struggling to lose weight because no diet plan fits your busy schedule, we build
+                            one that revolves around your life.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="stack-card">
+                    <div class="stack-card-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <div class="stack-card-content">
+                        <h3>Need a Dedicated Coach?</h3>
+                        <p>If you're looking for a dedicated coach who creates a personalized roadmap based on your
+                            lifestyle and preferences.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="stack-card">
+                    <div class="stack-card-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="stack-card-content">
+                        <h3>Love Food?</h3>
+                        <p>If you wish to enjoy your favorite Indian foods—like Paneer, Chicken, or Rice—without feeling
+                            guilty about your diet.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="stack-card">
+                    <div class="stack-card-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div class="stack-card-content">
+                        <h3>Worried About Health?</h3>
+                        <p>If you are worried about your health markers but unsure where to start with fitness or
+                            nutrition.</p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="stack-card">
+                    <div class="stack-card-icon">
+                        <i class="fas fa-fist-raised"></i>
+                    </div>
+                    <div class="stack-card-content">
+                        <h3>Need Accountability?</h3>
+                        <p>If you find it easier to stay motivated when someone is holding you accountable every single
+                            week.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Stats Section -->
+    <section class="section stats-section fade-in" style="background-color: var(--bg-light); padding-top: 0;">
+        <div class="container text-center">
+            <h2 class="mb-6" style="font-size: 2.5rem; color: var(--text-dark);">RESEARCH-BACKED <span
+                    style="color: var(--primary-color);">RESULTS:</span></h2>
+
+            <div class="grid-3 mb-6">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="94" data-suffix="%">0%</div>
+                    <div class="stat-label">Success Rate</div>
+                    <p class="stat-desc">Your Health is Too Important for Guesswork</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="87" data-suffix="%">0%</div>
+                    <div class="stat-label">Maintain Results</div>
+                    <p class="stat-desc">Still transformed 12 months later</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="0" data-suffix="%">0%</div>
+                    <div class="stat-label">Crash Dieting</div>
+                    <p class="stat-desc">Science Backed Plans and Diets</p>
+                </div>
+            </div>
+
+            <div class="cta-container">
+                <a href="#" class="btn btn-block-cta modal-trigger">
+                    Get started with 3 Months Plan at Just ₹1,853/month
+                </a>
+                <div class="emi-tag justify-center mt-3" style="font-size: 1rem;">
+                    <i class="fas fa-credit-card"></i> No Cost EMI Available
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Journey Timeline Section -->
+    <section class="section timeline-section fade-in" style="background-color: #fff;" id="journey">
+        <div class="container">
+            <h2 class="text-center mb-6">Your Journey to <span
+                    style="color: var(--primary-color);">Transformation</span></h2>
+
+            <div class="timeline-container">
+                <div class="timeline-line">
+                    <div class="timeline-line-fill"></div>
+                </div>
+
+                <!-- Step 1 -->
+                <div class="timeline-item left">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <span class="timeline-tag">DAY 1</span>
+                        <h3>Apply & Consult</h3>
+                        <ul>
+                            <li>Fill out the application form</li>
+                            <li>Book your free discovery call</li>
+                            <li>Discuss goals with your coach</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="timeline-item right">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <span class="timeline-tag">WITHIN 24 HOURS</span>
+                        <h3>Onboarding</h3>
+                        <ul>
+                            <li>Receive access to the Peaktrain App</li>
+                            <li>Complete lifestyle assessment</li>
+                            <li>Upload current physique photos</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="timeline-item left">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <span class="timeline-tag">WITHIN 72 HOURS</span>
+                        <h3>Get Your Plan</h3>
+                        <ul>
+                            <li>First 1:1 consultation call</li>
+                            <li>Receive personalized meal plan</li>
+                            <li>Get custom workout routine</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="timeline-item right">
+                    <div class="timeline-marker">4</div>
+                    <div class="timeline-content">
+                        <span class="timeline-tag">WEEK 1-12</span>
+                        <h3>Transform</h3>
+                        <div class="timeline-sub-card">
+                            <h4>Week 1-2: Build Foundation</h4>
+                            <p>Learn the basics, form habits, track progress</p>
+                        </div>
+                        <div class="timeline-sub-card">
+                            <h4>Week 3-6: See Results</h4>
+                            <p>Visible changes, adjusted plans, stay motivated</p>
+                        </div>
+                        <div class="timeline-sub-card">
+                            <h4>Week 7-10: Break Plateaus</h4>
+                            <p>Master routines, fine-tune nutrition, keep progressing</p>
+                        </div>
+                        <div class="timeline-sub-card">
+                            <h4>Week 11-12: Lock It In</h4>
+                            <p>Sustainable habits, maintenance strategies, celebrate success</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You Get & Expected Results -->
+    <section class="section fade-in" style="background-color: #f8f9fa;">
+        <div class="container">
+            <!-- What You Get -->
+            <div class="text-center mb-6">
+                <h2 class="mb-4">WHAT YOU GET <span style="color: var(--text-dark);">THROUGHOUT:</span></h2>
+                <div class="benefits-list" style="display: inline-block; text-align: left;">
+                    <div class="benefit-item"><i class="fas fa-check-circle" style="color: var(--primary-color);"></i>
+                        Unlimited coach access (4-hour response time)</div>
+                    <div class="benefit-item"><i class="fas fa-check-circle" style="color: var(--primary-color);"></i>
+                        Weekly check-ins & plan adjustments</div>
+                    <div class="benefit-item"><i class="fas fa-check-circle" style="color: var(--primary-color);"></i>
+                        Community support</div>
+                    <div class="benefit-item"><i class="fas fa-check-circle" style="color: var(--primary-color);"></i>
+                        Progress tracking in real-time</div>
+                </div>
+            </div>
+
+            <br><br>
+
+            <!-- Expected Results -->
+            <div class="text-center">
+                <h2 class="mb-6">EXPECTED RESULTS <span style="color: var(--primary-color);">AFTER 90 DAYS:</span></h2>
+                <div class="grid-2 expected-results-grid">
+                    <div class="result-card">
+                        <i class="fas fa-dumbbell fa-2x mb-3" style="color: var(--primary-color);"></i>
+                        <h4>Lost Weight & Gained Muscle</h4>
+                    </div>
+                    <div class="result-card">
+                        <i class="fas fa-weight fa-2x mb-3" style="color: var(--primary-color);"></i>
+                        <h4>Reduced Body Fat by 5-12%</h4>
+                    </div>
+                    <div class="result-card">
+                        <i class="fas fa-carrot fa-2x mb-3" style="color: var(--primary-color);"></i>
+                        <h4>Learned How to Eat for Life</h4>
+                    </div>
+                    <div class="result-card">
+                        <i class="fas fa-calendar-check fa-2x mb-3" style="color: var(--primary-color);"></i>
+                        <h4>Built Sustainable Habits</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Medical / Science Section (Adapted for Peaktrain Blog/Education) -->
+    <section class="section fade-in">
+        <div class="container text-center">
+            <span class="hero-subtitle">EDUCATION FIRST</span>
+            <h2 class="mb-6">Learn How to Train Smart & Eat Right</h2>
+            <p class="mb-6" style="color: var(--text-light);">We empower you with knowledge. Check out our latest
+                insights.</p>
+            <div class="grid-3">
+                <div>
+                    <i class="fas fa-fire fa-3x mb-4" style="color: var(--primary-color);"></i>
+                    <h3>Fat Loss Myths</h3>
+                    <p style="color: var(--text-light);">Debunking cardio vs weight training for weight loss.</p>
+                </div>
+                <div>
+                    <i class="fas fa-apple-alt fa-3x mb-4" style="color: var(--primary-color);"></i>
+                    <h3>Nutrition Facts</h3>
+                    <p style="color: var(--text-light);">Understanding safety and nutrients in microwaved food.</p>
+                </div>
+                <div>
+                    <i class="fas fa-leaf fa-3x mb-4" style="color: var(--primary-color);"></i>
+                    <h3>Superfoods</h3>
+                    <p style="color: var(--text-light);">Benefits of Makhana, Garlic, and other local superfoods.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Form Section Removed -->
+
+    <!-- FAQ Section -->
+    <section class="section fade-in">
+        <div class="container" style="max-width: 800px;">
+            <h2 class="text-center mb-6">Frequently Asked Questions</h2>
+
+            <div class="accordion-item active">
+                <div class="accordion-header">
+                    What makes Peaktrain different?
+                    <i class="fas fa-plus icon-plus"></i>
+                </div>
+                <div class="accordion-content" style="max-height: 500px;">
+                    <p>We provide 1-on-1 coaching with real human interaction, not automated bots. Our plans are highly
+                        personalized to your lifestyle, food preferences, and available equipment.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    Do I need a gym membership?
+                    <i class="fas fa-plus icon-plus"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>No! We can design effective home workout plans using bodyweight or minimal equipment. We work
+                        with what you have.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    Can I eat Indian food?
+                    <i class="fas fa-plus icon-plus"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>Absolutely. We specialize in creating nutrition plans that include staple Indian foods, ensuring
+                        you don't have to give up your culture to get fit.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    How does online coaching work?
+                    <i class="fas fa-plus icon-plus"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>You get a personalized plan via our app. You track your workouts and meals. We check in weekly to
+                        review your progress, answer questions, and adjust the plan as needed.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: #111; color: white; padding: 60px 0;">
+        <div class="container">
+            <div class="grid-4 footer-grid">
+                <div>
+                    <img src="Peak-Train-1.png" alt="Peaktrain" style="max-width: 120px; margin-bottom: 20px;">
+                    <p style="color: #888; margin-bottom: 20px;">Sustainable fitness & nutrition for permanent
+                        transformation.</p>
+                </div>
+                <div>
+                    <h4 style="color: white; margin-bottom: 15px;">Quick Links</h4>
+                    <ul style="color: #888; line-height: 2;">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#success-stories">Success Stories</a></li>
+                        <li><a href="#journey">Journey</a></li>
+                        <li><a href="#" class="modal-trigger">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: white; margin-bottom: 15px;">Connect</h4>
+                    <ul style="color: #888; line-height: 2;">
+                        <li><a href="mailto:peak.trainn@gmail.com">peak.trainn@gmail.com</a></li>
+                        <li>+91 90562 42601</li>
+                    </ul>
+                    <div class="social-icons-footer">
+                        <a href="https://www.instagram.com/peak.trainn" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 style="color: white; margin-bottom: 15px;">Locations</h4>
+                    <ul style="color: #888; line-height: 2;">
+                        <li>India (Delhi, Mumbai, Pune, Bangalore)</li>
+                        <li>Canada (Nationwide)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center"
+                style="margin-top: 40px; border-top: 1px solid #333; padding-top: 20px; color: #666;">
+                &copy; 2026 Peak Train. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Sticky Footer CTA -->
+    <div class="sticky-footer-cta">
+        <div class="sticky-footer-content">
+            <div>
+                <span class="price-tag">₹5,559</span> <span class="original-price">₹8,800</span>
+            </div>
+            <div class="plan-info">Get started with 3 Months Plan Today!</div>
+            <div class="emi-tag">
+                <i class="fas fa-credit-card"></i> No Cost EMI Available
+            </div>
+        </div>
+        <a href="#" class="sticky-btn modal-trigger">Transform Your Journey Now</a>
+    </div>
+
+    <!-- Consultation Modal -->
+    <div id="consultationModal" class="modal-overlay">
+        <div class="modal-container">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <h3>Let's Build Your <span class="text-primary">Fitness Plan</span> Together</h3>
+                <p>Answer a few quick questions to get started.</p>
+            </div>
+            <div class="lead-form modal-form">
+                <form action="https://formspree.io/f/mbdarobv" method="POST" id="modalContactForm">
+                    <input type="hidden" name="form-name" value="contact">
+                    <div class="form-group">
+                        <label>What is your primary goal?</label>
+                        <select class="form-control" name="goal">
+                            <option>Lose Fat</option>
+                            <option>Build Muscle</option>
+                            <option>Improve Health</option>
+                            <option>Prepare for Event</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <div class="radio-group">
+                            <label class="radio-option"><input type="radio" name="gender" value="male"> Male</label>
+                            <label class="radio-option"><input type="radio" name="gender" value="female"> Female</label>
+                        </div>
+                    </div>
+                    <div class="grid-2" style="gap: 20px;">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" class="form-control" name="full-name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" class="form-control" name="phone" placeholder="+91 98765 43210" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" class="form-control" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border: none;">Book Consultation
+                        Call</button>
+                    <p class="text-center mt-3" style="font-size: 0.8rem; color: var(--text-light); margin-top: 15px;">
+                        We respect your privacy. No spam.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
